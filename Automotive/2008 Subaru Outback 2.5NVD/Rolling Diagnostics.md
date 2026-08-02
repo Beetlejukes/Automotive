@@ -7,7 +7,7 @@
 > - **Trim:** 2.5i Limited Wagon
 > - **Driveline:** Symmetrical AWD
 > - **Engine:** EJ253 2.5L SOHC 16-Valve
-> - **Engine Family:** 7FJXB02.5
+> - **Engine Family:** 7FJXB02.5NVD
 
 ---
 ## Major Issues
@@ -67,11 +67,6 @@
 ## Likely Diagnoses
 
 ---
-*My current hypothesis is that there was a slow head gasket leak which developed at some point in the vehicle's past which caused the original catalytic converter to fail. I'm not certain whether or not that original gasket was replaced or simply patched temporarily with a purpose-made chemical bonding solution, but we already know the catalytic converter was replaced at some point.*
-
-*All said, testing the integrity of the head gaskets seems the wisest place to start*
-
----
 
 > [!Info] ## Head Gasket Failure
 > ---
@@ -90,4 +85,9 @@
 > 
 > Replacement head gaskets are easily available and well-designed aftermarket multi-layered steel parts are more reliable than OEM design parts; the same, unfortunately, cannot be said for the catalytic converter.
 > 
+> ---
+> 
+> #### Example Process
+> 
+> [Subaru Forester Owner Head Gasket Replacement; Same Engine](https://www.subaruforester.org/threads/diy-99-10-ej25-sohc-head-gaskets-you-can-do-it.857699/?utm_source=google&utm_medium=organic)
 > 
