@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "2fb0589d84a98b85",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7c29e75cb6c6c5a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "26a819fda4528ca6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Automotive/1998 Subaru Impreza 2.2L/Maintenance Log.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Maintenance Log"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2612974901f64801",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8473b531526d5d6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "89b77460f9a541fb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "92eef113388e92b6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ec0ac903c960e0a8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "a385b86814545fe2",
+    "type": "split",
+    "children": [
+      {
+        "id": "43e7efd096e1aa2f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c82a4961fb700864",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Automotive/1998 Subaru Impreza 2.2L/Maintenance Log.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "a23b9308400d1b79",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Automotive/1998 Subaru Impreza 2.2L/Maintenance Log.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "10e314d4d6392a5e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7b023d1a59c50839",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "07ea2a10c986e0ad",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Automotive/1998 Subaru Impreza 2.2L/Maintenance Log.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "26a819fda4528ca6",
+  "lastOpenFiles": [
+    "Automotive/1998 Subaru Impreza 2.2L/Overview.md",
+    "Automotive/1998 Subaru Impreza 2.2L/Maintenance Log.md",
+    "Automotive/2008 Subaru Outback 2.5NVD/Rolling Diagnostics.md",
+    "Automotive/2008 Subaru Outback 2.5NVD/Maintenance Log.md",
+    "Automotive/2008 Subaru Outback 2.5NVD/Reference Images/2007 Outback Discolored Coolant 02.jpg",
+    "Automotive/2008 Subaru Outback 2.5NVD/Reference Images/2007 Outback Discolored Coolant 01.jpg",
+    "Automotive/1998 Subaru Impreza 2.2L"
+  ]
+}
