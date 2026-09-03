@@ -1,14 +1,14 @@
 ## To-Do List
 
-- [ ] Change engine oil + filter
-- [ ] Coolant service
-- [ ] ATF service
-- [ ] Front+rear diff gear oil
-- [ ] New spark plugs
-- [ ] New timing belt+tensioner
-- [ ] New water pump
-- [ ] Change brakes
-- [ ] Replace PCV valve
-- [ ] Replace serpentine belt
-- [ ] Replace hoses
-- [ ] Rotate/balance/align tires
+- [ ] Inner Tie Rods
+	- Both inner tie rod boots torn
+	- Aftermarket replacements available in price range:
+		- $13-$25
+- [ ] Front CV Axles
+	- Both front CV Axles need replacement
+	- Aftermarket replacements available in price range:
+		- $70-$140
+- [ ] Washer Pump
+	- Pump for windshield washer fluid needs diagnosis and possible replacement
+	- Aftermarket replacements available in price range:
+		- $14-$24
